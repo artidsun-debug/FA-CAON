@@ -1,0 +1,7 @@
+{
+  "name": "FirstArthur CMS",
+  "description": "ระบบบริหารจัดการงานก่อสร้างครบวงจร สำหรับบริษัท FirstArthur (Construction Management System)",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
